@@ -1,1 +1,3 @@
-This is the AI-DSL ontology specification document. Its overall purpose is to discuss and iteratively specify requirements for the ontology and update them as the project progresses. The immediate goal is to agree on minimal requirement for bootstrapping the implementation of the ontology. The main AI-DSL development repo is hosted at [https://github.com/singnet/ai-dsl](https://github.com/singnet/ai-dsl).
+This is the AI-DSL ontology specification document. The immediate goal is to agree on minimal requirement for bootstrapping the implementation of the ontology. However, the mid/long-term purpose is to continuously discuss and augment requirements for each experimentation/review cycle.
+
+Main AI-DSL development repo is available at [https://github.com/singnet/ai-dsl](https://github.com/singnet/ai-dsl).
