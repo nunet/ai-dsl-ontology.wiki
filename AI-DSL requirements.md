@@ -1,3 +1,13 @@
+<!-- MarkdownTOC -->
+
+- Plase in SNet ecosystem
+- High level functionalities / components
+- Roadmap
+- Footnotes
+
+<!-- /MarkdownTOC -->
+
+
 AI-DSL ontology defines data and task types to be used by AI-DSL. Requirements for the ontology are shaped by the spope and specification of the AI-DSL itself. Here is the short summary of such general AI-DSL requirements<sup>[1](#footnote1)</sup>:
 
 
