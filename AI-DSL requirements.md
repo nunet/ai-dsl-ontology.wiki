@@ -1,8 +1,5 @@
-AI-DSL ontology defines data and task types to be used by AI-DSL. Requirements for the ontology are shaped by the spope and specification of the AI-DSL itself. Here is the short summary of such requirements compiled from the following documens:
+AI-DSL ontology defines data and task types to be used by AI-DSL. Requirements for the ontology are shaped by the spope and specification of the AI-DSL itself. Here is the short summary of such general AI-DSL requirements<sup>[1](#footnote1)</sup>:
 
-* Dec 10, 2020; [blogpost](https://blog.singularitynet.io/ai-dsl-toward-a-general-purpose-description-language-for-ai-agents-21459f691b9e) by Ben and Nil;
-* Feb 1, 2020; [SingularityNET Phase Two information memorandum](https://rebrand.ly/SNPhase2);
-* Internal memos;
 
 ## Position in SNet ecosystem
 * Each SNet Layer 2 system will be represnted within the AI-DSL via a system-specific sybsystems to match and coordinate agents; 
@@ -30,7 +27,9 @@ AI-DSL ontology defines data and task types to be used by AI-DSL. Requirements f
 * 2023-25:
     * AI tool for converting natural language descriptions of agents to formal descriptions of agents on AI-DSL
 
-
-
-
+## Footnotes
+<a name="footnote1">[1]</a> : initial sources of general AI-DSL requirements:
+* Dec 10, 2020; [blogpost](https://blog.singularitynet.io/ai-dsl-toward-a-general-purpose-description-language-for-ai-agents-21459f691b9e) by Ben and Nil;
+* Feb 1, 2020; [SingularityNET Phase Two information memorandum](https://rebrand.ly/SNPhase2);
+* Internal memos;
 
