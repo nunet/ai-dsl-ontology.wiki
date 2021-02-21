@@ -23,10 +23,12 @@ AI-DSL ontology defines data and task types to be used by AI-DSL. Requirements f
 * 2021: 
     * alpha version of AI-DSL for Cardano-based Singularity NET agents;
     * DEEP Funding infrastructure for extending AI-DSL to various domains by the community;
+    * Service ontology (as part of AI-DSL ontology) for easier discovery or AI agents based on various criteria;
 * 2022:
     * integration of AI-DSL into routine operations of Cardano portions of the network;
     * extension of SL2 systems using AI-DSL;
-    * Implementing matchmaking bots leveraging AI-DSL to automatically match requests with agents capable to fulfill them;
+    * service quality evaluators, interfacing with the platform via AI-DSL;
+    * matchmaking bots leveraging AI-DSL to automatically match requests with agents capable to fulfill them;
 * 2023-25:
     * AI tool for converting natural language descriptions of agents to formal descriptions of agents on AI-DSL
 
