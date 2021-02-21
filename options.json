@@ -7,10 +7,11 @@
   "rules": {
     "exclude": [],
     "order": [
-      "Home.md"
+      "Home.md",
+      "AI-DSL requirements.md"
     ]
   },
-  "separator": ":-",
+  "separator": ":",
   "linkTemplate": "./%s",
   "menuFile": "_Sidebar.md",
   "multilang": false,

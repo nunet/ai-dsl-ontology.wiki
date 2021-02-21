@@ -1,16 +1,7 @@
-<!-- MarkdownTOC -->
-
-- Place in SNet ecosystem
-- High level functionalities / components
-- Roadmap
-- Footnotes
-
-<!-- /MarkdownTOC -->
-
-
 AI-DSL ontology defines data and task types to be used by AI-DSL. Requirements for the ontology are shaped by the spope and specification of the AI-DSL itself. Here is the short summary of such general AI-DSL requirements<sup>[1](#footnote1)</sup>:
 
-## Place in SNet ecosystem
+
+## Plase in SNet ecosystem
 * Each SNet Layer 2 system will be represnted within the AI-DSL via a system-specific sybsystems to match and coordinate agents; 
 * AI-DSL will be used for explicit support of the notion of AI agents systems launched for coordinated interoperation in terms of:
     * 'service fleet management', requiring interface for manually or automatically managing many interconnected SNET AI agents;
