@@ -4,8 +4,7 @@ AI-DSL ontology defines data and task types to be used by AI-DSL. Requirements f
 * Feb 1, 2020; [SingularityNET Phase Two information memorandum](https://rebrand.ly/SNPhase2);
 * Internal memos;
 
-## Overall gaols and place in SNet ecosystem
-
+## Position in SNet ecosystem
 * Each SNet Layer 2 system will be represnted within the AI-DSL via a system-specific sybsystems to match and coordinate agents; 
 * AI-DSL will be used for explicit support of the notion of AI agents systems launched for coordinated interoperation in terms of:
     * 'service fleet management', requiring interface for manually or automatically managing many interconnected SNET AI agents;
@@ -18,8 +17,7 @@ AI-DSL ontology defines data and task types to be used by AI-DSL. Requirements f
 * A full dependent-type language for AIs to describe capabilities to each other
 * Deep integration of the AI-DSL into the Cardano Plutus smart contract framework
 
-## AI-DSL Roadmap
-
+## Roadmap
 * 2021: 
     * alpha version of AI-DSL for Cardano-based Singularity NET agents;
     * DEEP Funding infrastructure for extending AI-DSL to various domains by the community;
