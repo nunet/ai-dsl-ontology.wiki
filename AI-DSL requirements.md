@@ -1,8 +1,8 @@
 <!-- MarkdownTOC levels="2,3" autolink="true" -->
 
-- [Place in SNet ecosystem](#place-in-snet-ecosystem)
-- [High level functionality](#high-level-functionality)
-- [Roadmap](#roadmap)
+- [Place in SNet ecosystem discuss](#place-in-snet-ecosystem-discuss)
+- [High level functionality discuss](#high-level-functionality-discuss)
+- [Roadmap discuss](#roadmap-discuss)
 - [Footnotes](#footnotes)
 
 <!-- /MarkdownTOC -->
@@ -11,8 +11,7 @@
 AI-DSL ontology defines data and task types to be used by AI-DSL. Requirements for the ontology are shaped by the spope and specification of the AI-DSL itself. Here is the short summary of such general AI-DSL requirements<sup>[1](#footnote1)</sup>:
 
 
-## Place in SNet ecosystem
-<sub><a href='something'>discuss<a/></sub>
+## Place in SNet ecosystem <sup><a href='https://github.com/nunet-io/ai-dsl-ontology/issues/8'>discuss</a></sup>
 
 * Each SNet Layer 2 system will be represented within the AI-DSL via a system-specific sybsystems to match and coordinate agents; 
 * AI-DSL will be used for explicit support of the notion of AI agents systems launched for coordinated interoperation in terms of:
@@ -20,15 +19,13 @@ AI-DSL ontology defines data and task types to be used by AI-DSL. Requirements f
     * 'decentralized service mesh', supporting services calling other services in the platform in a decentralized manner;
 * SNet AI-DSL wil integrate into OpenCog Hyperon (and possibly other SNet Layer 3 technologies) and used to guide internal representation of algorithms in a network populated by heterogenous inter-operating AI agents;
 
-## High level functionality
-<sub><a href='something'>discuss<a/></sub>
+## High level functionality <sup><a href='https://github.com/nunet-io/ai-dsl-ontology/issues/9'>discuss</a></sup>
 
 * An AI service ontology for easier service discovery;
 * A full dependent-type language for AIs to describe capabilities to each other
 * Deep integration of the AI-DSL into the Cardano Plutus smart contract framework
 
-## Roadmap
-<sub><a href='something'>discuss<a/></sub>
+## Roadmap <sup><a href='something'>discuss</a></sup>
     
 * 2021: 
     * alpha version of AI-DSL for Cardano-based Singularity NET agents;

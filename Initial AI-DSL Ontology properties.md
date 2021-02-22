@@ -9,3 +9,6 @@ Initially, the description of each AI service should include at least these prop
 * Computational resource cost
 * Quality of results
 
+
+## Ontology language and hosting engine <sup><a href='https://github.com/nunet-io/ai-dsl-ontology/issues/5'>discuss</a>a></sup>
+
