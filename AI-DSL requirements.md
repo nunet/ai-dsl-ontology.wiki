@@ -1,7 +1,7 @@
 <!-- MarkdownTOC levels="2,3" autolink="true" -->
 
 - [Place in SNet ecosystem](#place-in-snet-ecosystem)
-- [High level functionalities / components](#high-level-functionalities--components)
+- [High level functionality](#high-level-functionality)
 - [Roadmap](#roadmap)
 - [Footnotes](#footnotes)
 
@@ -20,7 +20,7 @@ AI-DSL ontology defines data and task types to be used by AI-DSL. Requirements f
     * 'decentralized service mesh', supporting services calling other services in the platform in a decentralized manner;
 * SNet AI-DSL wil integrate into OpenCog Hyperon (and possibly other SNet Layer 3 technologies) and used to guide internal representation of algorithms in a network populated by heterogenous inter-operating AI agents;
 
-## High level functionalities / components
+## High level functionality
 <sub><a href='something'>discuss<a/></sub>
 
 * An AI service ontology for easier service discovery;
