@@ -1,10 +1,10 @@
 <!-- MarkdownTOC levels="2,3" autolink="true" -->
 
 - [High level requirements](#high-level-requirements)
-	- [Extendability discuss](#extendability-discuss)
-	- [Competing versions and consensus discuss](#competing-versions-and-consensus-discuss)
-	- [Code-level / service-level APIs discuss](#code-level--service-level-apis-discuss)
-- [Key AI Agents properties discuss](#key-ai-agents-properties-discuss)
+	- [Extendability](#extendability-discuss)
+	- [Competing versions and consensus](#competing-versions-and-consensus-discuss)
+	- [Code-level / service-level APIs](#code-level--service-level-apis-discuss)
+- [Key AI Agents properties](#key-ai-agents-properties-discuss)
 - [Footnotes](#footnotes)
 
 <!-- /MarkdownTOC -->
