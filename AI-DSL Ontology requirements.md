@@ -1,3 +1,14 @@
+<!-- MarkdownTOC levels="2,3" autolink="true" -->
+
+- [High level requirements](#high-level-requirements)
+	- [Extendability discuss](#extendability-discuss)
+	- [Competing versions and consensus discuss](#competing-versions-and-consensus-discuss)
+	- [Code-level / service-level APIs discuss](#code-level--service-level-apis-discuss)
+- [Key AI Agents properties discuss](#key-ai-agents-properties-discuss)
+- [Footnotes](#footnotes)
+
+<!-- /MarkdownTOC -->
+
 ## High level requirements
 
 ### Extendability <sup><a href='https://github.com/nunet-io/ai-dsl-ontology/issues/1'>discuss</a></sup>
