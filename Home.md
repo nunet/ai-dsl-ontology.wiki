@@ -2,7 +2,7 @@ This is the AI-DSL ontology specification document. The immediate goal is to agr
 
 * [AI DSL requirements](./AI-DSL%20requirements)
 * [Ontology requirements](./AI-DSL%20Ontology%20requirements)
-* [Development and deployment](./Ontology%20development%20and%20deployment)
-* [Initial properties](./Intial%20AI-DSL%20Ontology%20properties)
+* [AI-DSL Ontology properties](./Intial%20AI-DSL%20Ontology%20properties)
+* [Ontology development and deployment](./Ontology%20development%20and%20deployment)
 
 Main AI-DSL development repo is available at [https://github.com/singnet/ai-dsl](https://github.com/singnet/ai-dsl).

@@ -2,7 +2,9 @@
 
 - [Place in SNet ecosystem discuss](#place-in-snet-ecosystem-discuss)
 - [High level functionality discuss](#high-level-functionality-discuss)
-- [Roadmap discuss](#roadmap-discuss)
+- [Roadmap](#roadmap)
+    - [Long term](#long-term)
+    - [Short-term for year 2021 discuss](#short-term-for-year-2021-discuss)
 - [Footnotes](#footnotes)
 
 <!-- /MarkdownTOC -->
@@ -25,11 +27,12 @@ AI-DSL ontology defines data and task types to be used by AI-DSL. Requirements f
 * A full dependent-type language for AIs to describe capabilities to each other
 * Deep integration of the AI-DSL into the Cardano Plutus smart contract framework
 
-## Roadmap <sup><a href='something'>discuss</a></sup>
+## Roadmap 
+
+### Long term
     
 * 2021: 
-    * alpha version of AI-DSL for Cardano-based Singularity NET agents;
-    * DEEP Funding infrastructure for extending AI-DSL to various domains by the community;
+    * Alpha version of AI-DSL for Cardano-based Singularity NET agents;
     * Service ontology (as part of AI-DSL ontology) for easier discovery or AI agents based on various criteria;
 * 2022:
     * integration of AI-DSL into routine operations of Cardano portions of the network;
@@ -38,6 +41,30 @@ AI-DSL ontology defines data and task types to be used by AI-DSL. Requirements f
     * matchmaking bots leveraging AI-DSL to automatically match requests with agents capable to fulfill them;
 * 2023-25:
     * AI tool for converting natural language descriptions of agents to formal descriptions of agents on AI-DSL
+
+### Short-term for year 2021 <sup><a href='https://github.com/nunet-io/ai-dsl-ontology/issues/11'>discuss</a></sup>
+
+#### First phase
+
+* Importation of existing data-type ontologies into AI-DSL framework, covering common data types such as images, text, videos plus some forms of relational data;
+* Initial formalization of compositional laws for key aspects of financial, temporal and computational costs
+* Initial formalization of compositional laws for simpler aspects of quality of results
+* Test suite for the partial AI-DSL implemented (see [section](./AI-DSL%20requirements#data-structures-and-infrastructure-discuss))
+
+*estimated time frame -- about 6 months from the start*
+
+#### Second phase
+
+* Importation of relevant domain-specific ontologies into AI-DSL framework, e.g. low hanging fruit will be biomedical and finance domains where existing ontologies are fairly mature 
+* Complete the formalization of compositional laws for financial, temporal and computational costs
+* Complete the formalization of compositional laws for quality of results (this will be a significant fraction of the work in this phase)
+* Extended test suite for the AI-DSL
+* Initial version of end-user language for AI-DSL
+* Integration into SingularityNET-on-Cardano platform (assuming that by the time Phase Two comes around, the porting of the SingularityNET marketplace to Cardano will have been completed)
+* Description of a set of 5-10 useful SingularityNET agents in the AI-DSL as reference cases
+
+*estimated time frame -- about 6 months after finishing the first phase*
+
 
 ## Footnotes
 <a name="footnote1">[1]</a> : initial sources of general AI-DSL requirements:
