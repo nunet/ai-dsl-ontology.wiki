@@ -1,10 +1,10 @@
 <!-- MarkdownTOC levels="2,3" autolink="true" -->
 
-- [Place in SNet ecosystem discuss](#place-in-snet-ecosystem-discuss)
-- [High level functionality discuss](#high-level-functionality-discuss)
+- [Place in SNet ecosystem](#place-in-snet-ecosystem-discuss)
+- [High level functionality](#high-level-functionality-discuss)
 - [Roadmap](#roadmap)
     - [Long term](#long-term)
-    - [Short-term for year 2021 discuss](#short-term-for-year-2021-discuss)
+    - [Short-term for year 2021](#short-term-for-year-2021-discuss)
 - [Footnotes](#footnotes)
 
 <!-- /MarkdownTOC -->
