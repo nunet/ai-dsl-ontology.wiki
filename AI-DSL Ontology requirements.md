@@ -25,6 +25,9 @@ We want both consistency (for enabling deterministic type checking -- as much as
 1. The globally accessible vocabulary / root ontology of grounded types will not allow for competing versions. In the sense, this level will be the true ontology, representable by a one and unique DAG in the network; 
 2. All other types and task definitions within the platform will be required to be derived from the root ontology (if they will want to be used for interaction with other agents); However, the platform will not restrict the number of competing versions or global consensus mechanisms of types and task descriptions on this level.
 
+Furthermore, the ontology and the AI-DSL logic should allow for some variant of 'soft matching' which would allow to find the type / service that does not satisfy all requirements exactly, but comes as closely as available in the platform. 
+
+
 ### Code-level / service-level APIs <sup><a href='https://github.com/nunet-io/ai-dsl-ontology/issues/3'>discuss</a></sup>
 
 It is important that the ontology is readable / writable by different components of the SNet platform, at least AI-DSL engine itself and each SNET service separately. This is needed because some of the required descriptors of an AI service will have to be dynamically calculated at the time of calling a service and will depend on the immediate context (e.g. price of service, a machine on which it is running, possibly reputation score, etc.). It is not clear at this point how much of this functionality will be possible (and practical) to implement on Idris. Even it if is possible to implement all AI-DSL purely on Idris, it will have to interface with the world, input from network and mutable states -- operations that may fail in run-time no matter how careful type checking is done during compile time<sup>[1](#footnote1)</sup>.
