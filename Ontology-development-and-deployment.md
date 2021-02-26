@@ -3,7 +3,7 @@
 - [Platform and mechanisms discuss](#platform-and-mechanisms-discuss)
 - [Initial direction and experiments](#initial-direction-and-experiments)
 	- [Data structures and infrastructure discuss](#data-structures-and-infrastructure-discuss)
-	- [Interfacing SingularityNET agents \[and NuNet adaptors\] to AI-DSL discuss](#interfacing-singularitynet-agents-and-nunet-adaptors-to-ai-dsl-discuss)
+	- [Interfacing SingularityNET agents \[and NuNet adaptors\] to AI-DSL](#interfacing-singularitynet-agents-and-nunet-adaptors-to-ai-dsl-discuss)
 
 <!-- /MarkdownTOC -->
 
@@ -23,11 +23,13 @@ Furthermore, resource utilization constraints may need to be exposed to all kind
 
 The goal would be to build the data structures and infrastructure which we already could use for developing the ontology and deploying/making it accessible right away for platform-wise experiments -- implementing and following the [dogfooding](https://en.wikipedia.org/wiki/Eating_your_own_dog_food) principle.
 
-### Interfacing SingularityNET agents [and NuNet adaptors] to AI-DSL <sup><a href='https://github.com/nunet-io/ai-dsl-ontology/issues/6'>discuss</a></sup>
+### Interfacing SingularityNET agents [and NuNet adapters] to AI-DSL <sup><a href='https://github.com/nunet-io/ai-dsl-ontology/issues/6'>discuss</a></sup>
 
 Here is the preliminary design of an experiment that can be started pretty much immediately and form the basis for a test suite that would be iteratively augmented as we go further:
 
 <img src='images/first_direction.png' width="1200">
+
+We will include this experiment into the nunet platform alpha development workflow. Here is the related issue for tracking the progress on the NuNet platform alpha milestone: https://gitlab.com/nunet/nunet-adapter/-/issues/16.
 
 
 
